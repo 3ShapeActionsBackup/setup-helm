@@ -18,7 +18,7 @@ Acceptable values are `latest` or any semantic version string such as `v4.3.1`. 
 Alternatively, the version can be read from a [`.tool-versions`](https://asdf-vm.com/manage/configuration.html) file (the format used by [asdf](https://asdf-vm.com/) and [mise](https://mise.jdx.dev/)) via the `version-file` input:
 
 ```yaml
-- uses: step-security/setup-helm@v5.0.0
+- uses: step-security/setup-helm@v5
   with:
      version-file: .tool-versions
   id: install
@@ -70,7 +70,7 @@ An optional fallback mirror can be used when version resolution, archive downloa
 The fallback archive follows the same checksum policy as the primary mirror. This capability follows the use case proposed by @mvtavares in [#227](https://github.com/Azure/setup-helm/pull/227).
 
 The cached helm binary path is prepended to the PATH environment variable as well as stored in the helm-path output variable.
-Refer to the action metadata file for details about all the inputs https://github.com/Azure/setup-helm/blob/master/action.yml
+Refer to the action metadata file for details about all the inputs https://github.com/step-security/setup-helm/blob/main/action.yml
 
 ```yaml
 - uses: step-security/setup-helm@v5
